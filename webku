@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah Kopi Si Bungsu</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #f4e1d2, #d4a574);
+            color: #333;
+            overflow-x: hidden;
+        }
+        header {
+            background: #8b4513;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            animation: fadeIn 2s ease-in;
+        }
+        h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin: 40px 0;
+            opacity: 0;
+            transform: translateX(-100px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+        .section.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .menu-item {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            opacity: 0;
+            transform: translateX(100px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+        .menu-item.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .coffee-img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            animation: fadeIn 2s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rumah Kopi Si Bungsu</h1>
+        <p>Tempat nyaman untuk menikmati kopi terbaik dari biji pilihan</p>
+    </header>
+
+    <div class="container">
+        <!-- Tentang Kami -->
+        <section class="section">
+            <h2>Tentang Kami</h2>
+            <p>Rumah Kopi Si Bungsu adalah kafe keluarga yang menyajikan kopi spesial dengan cita rasa autentik. Kami menggunakan biji kopi lokal yang dipanggang segar setiap hari, cocok untuk pecinta kopi sejati.</p>
+        </section>
+
+        <!-- Menu Kopi -->
+        <section class="section">
+            <h2>Menu Kopi Kami</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="c:\Users\USER\Downloads\20 Must Try Espresso Drinks.jpg" alt="Espresso Long Black" class="coffee-img">
+                    <h3>Espresso</h3>
+                    <p>Kopi espresso yang diseduh lebih lama untuk rasa yang lebih ringan.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Americano" alt="Americano Ice" class="coffee-img">
+                    <h3>Long Black</h3>
+                    <p>Kopi Long Black yang hangat dan nikmat.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Americano" alt="Americano Ice" class="coffee-img">
+                    <h3>Americano Ice</h3>
+                    <p>Espresso dicampur air dingin, segar untuk cuaca panas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Affogato" alt="Affogato Ice" class="coffee-img">
+                    <h3>Affogato Ice</h3>
+                    <p>Es krim vanilla dituangkan espresso panas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=CaffeLatte" alt="Caffe Latte Hot" class="coffee-img">
+                    <h3>Caffe Latte Hot</h3>
+                    <p>Espresso dengan susu panas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=CaffeLatteIce" alt="Caffe Latte Ice" class="coffee-img">
+                    <h3>Caffe Latte Ice</h3>
+                    <p>Espresso dengan susu dingin dan es.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Cappuccino" alt="Cappuccino Hot" class="coffee-img">
+                    <h3>Cappuccino Hot</h3>
+                    <p>Espresso dengan busa susu panas dan cokelat.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=CappuccinoIce" alt="Cappuccino Ice" class="coffee-img">
+                    <h3>Cappuccino Ice</h3>
+                    <p>Espresso dengan busa susu dingin dan es.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=VanillaLatte" alt="Vanilla Latte Hot" class="coffee-img">
+                    <h3>Vanilla Latte Hot</h3>
+                    <p>Caffe latte dengan sirup vanilla panas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=VanillaLatteIce" alt="Vanilla Latte Ice" class="coffee-img">
+                    <h3>Vanilla Latte Ice</h3>
+                    <p>Caffe latte dengan sirup vanilla dingin.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=CaramelLatte" alt="Caramel Latte Hot" class="coffee-img">
+                    <h3>Caramel Latte Hot</h3>
+                    <p>Caffe latte dengan sirup karamel panas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=CaramelLatteIce" alt="Caramel Latte Ice" class="coffee-img">
+                    <h3>Caramel Latte Ice</h3>
+                    <p>Caffe latte dengan sirup karamel dingin.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Hazelnut" alt="Hazelnut Hot" class="coffee-img">
+                    <h3>Hazelnut Hot</h3>
+                    <p>Kopi dengan sirup hazelnut panas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=HazelnutIce" alt="Hazelnut Ice" class="coffee-img">
+                    <h3>Hazelnut Ice</h3>
+                    <p>Kopi dengan sirup hazelnut dingin.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Nutella" alt="Coffee Nutella Ice" class="coffee-img">
+                    <h3>Coffee Nutella Ice</h3>
+                    <p>Kopi dingin dengan topping Nutella.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Mochaccino" alt="Mochaccino Hot" class="coffee-img">
+                    <h3>Mochaccino Hot</h3>
+                    <p>Espresso dengan cokelat dan susu panas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=MochaccinoIce" alt="Mochaccino Ice" class="coffee-img">
+                    <h3>Mochaccino Ice</h3>
+                    <p>Espresso dengan cokelat dan susu dingin.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=CoffeeFrenzy" alt="Coffee Frenzy Ice" class="coffee-img">
+                    <h3>Coffee Frenzy Ice</h3>
+                    <p>Kopi dingin dengan campuran rasa unik.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Lemonade" alt="Lemonade Ice" class="coffee-img">
+                    <h3>Lemonade Ice</h3>
+                    <p>Minuman lemon dingin tanpa kopi.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Pinacolada" alt="Pinacolada Coffee Ice" class="coffee-img">
+                    <h3>Pinacolada Coffee Ice</h3>
+                    <p>Kopi dingin dengan rasa pinacolada.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=VietnamDrip" alt="Vietnam Drip Ice" class="coffee-img">
+                    <h3>Vietnam Drip Ice</h3>
+                    <p>Kopi Vietnam yang diseduh dingin.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=V60" alt="V60 Hot" class="coffee-img">
+                    <h3>V60 Hot</h3>
+                    <p>Kopi manual brew V60 panas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=V60Ice" alt="V60 Ice" class="coffee-img">
+                    <h3>V60 Ice</h3>
+                    <p>Kopi manual brew V60 dingin.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Sicube" alt="Sicube Coffee Ice" class="coffee-img">
+                    <h3>Sicube Coffee Ice</h3>
+                    <p>Kopi dingin dengan es cube khusus.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Milkshake -->
+        <section class="section">
+            <h2>Menu Milkshake Kami</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Chocolate" alt="Milkshake Coklat" class="coffee-img">
+                    <h3>Milkshake Coklat</h3>
+                    <p>Milkshake kaya rasa coklat, creamy dan lezat.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Strawberry" alt="Milkshake Strawberry" class="coffee-img">
+                    <h3>Milkshake Strawberry</h3>
+                    <p>Milkshake segar dengan rasa stroberi alami.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Mango" alt="Milkshake Manggo" class="coffee-img">
+                    <h3>Milkshake Manggo</h3>
+                    <p>Milkshake tropis dengan mangga manis.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Greentea" alt="Milkshake Grentea" class="coffee-img">
+                    <h3>Milkshake Greentea</h3>
+                    <p>Milkshake hijau dengan rasa teh hijau.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Vanilla" alt="Milkshake Vanilla" class="coffee-img">
+                    <h3>Milkshake Vanilla</h3>
+                    <p>Milkshake klasik dengan aroma vanilla.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Milo" alt="Milkshake Milo" class="coffee-img">
+                    <h3>Milkshake Milo</h3>
+                    <p>Milkshake energik dengan Milo.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Oreo" alt="Milkshake Oreo" class="coffee-img">
+                    <h3>Milkshake Oreo</h3>
+                    <p>Milkshake crunchy dengan biskuit Oreo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Favorite -->
+        <section class="section">
+            <h2>Menu Favorite Kami</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=ChocolateMagnum" alt="Chocolate Magnum" class="coffee-img">
+                    <h3>Chocolate Magnum</h3>
+                    <p>Minuman coklat premium dengan topping Magnum.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=ChocoMatcha" alt="Choco Matcha Ice" class="coffee-img">
+                    <h3>Choco Matcha Ice</h3>
+                    <p>Campuran coklat dan matcha dingin yang menyegarkan.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=RedVelvet" alt="Red Velvet" class="coffee-img">
+                    <h3>Red Velvet</h3>
+                    <p>Minuman dengan rasa red velvet yang lembut.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Mocktail -->
+        <section class="section">
+            <h2>Menu Mocktail Kami</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=BlueIllusion" alt="Blue Illusion" class="coffee-img">
+                    <h3>Blue Illusion</h3>
+                    <p>Mocktail biru dengan rasa tropis dan segar.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=VirginMary" alt="Virgin Mary" class="coffee-img">
+                    <h3>Virgin Mary</h3>
+                    <p>Mocktail klasik tanpa alkohol, pedas dan menyegarkan.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Lamborghini" alt="Lamborghini" class="coffee-img">
+                    <h3>Lamborghini</h3>
+                    <p>Mocktail berlapis dengan rasa buah campur.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=StrawberryMojito" alt="Strawberry Mojito" class="coffee-img">
+                    <h3>Strawberry Mojito</h3>
+                    <p>Mocktail stroberi dengan mint dan soda.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=OrangeSquash" alt="Orange Squash" class="coffee-img">
+                    <h3>Orange Squash</h3>
+                    <p>Mocktail jeruk segar dengan rasa manis.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=MangoSquash" alt="Mango Squash" class="coffee-img">
+                    <h3>Mango Squash</h3>
+                    <p>Mocktail mangga tropis yang juicy.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Juice -->
+        <section class="section">
+            <h2>Menu Juice Kami</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Alpukat" alt="Juice Alpukat" class="coffee-img">
+                    <h3>Juice Alpukat</h3>
+                    <p>Juice alpukat segar dan creamy.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Melon" alt="Juice Melon" class="coffee-img">
+                    <h3>Juice Melon</h3>
+                    <p>Juice melon manis dan menyegarkan.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Mango" alt="Juice Manggo" class="coffee-img">
+                    <h3>Juice Manggo</h3>
+                    <p>Juice mangga tropis yang lezat.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Strawberry" alt="Juice Strawberry" class="coffee-img">
+                    <h3>Juice Strawberry</h3>
+                    <p>Juice stroberi alami dan segar
+                                        </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=Jeruk" alt="Juice Jeruk" class="coffee-img">
+                    <h3>Juice Jeruk</h3>
+                    <p>Juice jeruk asam manis yang vitamin C tinggi.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=BuahNaga" alt="Juice Buah Naga" class="coffee-img">
+                    <h3>Juice Buah Naga</h3>
+                    <p>Juice buah naga segar dan menyehatkan.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Tea -->
+        <section class="section">
+            <h2>Menu Tea Kami</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=TehManis" alt="Teh Manis" class="coffee-img">
+                    <h3>Teh Manis</h3>
+                    <p>Teh hangat klasik dengan manis pas.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=LemonTea" alt="Lemon Tea" class="coffee-img">
+                    <h3>Lemon Tea</h3>
+                    <p>Teh segar dengan perasan lemon alami.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=TehTarik" alt="Teh Tarik" class="coffee-img">
+                    <h3>Teh Tarik</h3>
+                    <p>Teh susu khas Malaysia, lembut dan creamy.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=TehSusuThai" alt="Teh Susu Thai" class="coffee-img">
+                    <h3>Teh Susu Thai</h3>
+                    <p>Teh tarik ala Thailand dengan rempah dan susu.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=GreenTeaThai" alt="Green Tea Thai" class="coffee-img">
+                    <h3>Green Tea Thai</h3>
+                    <p>Teh hijau Thai dengan susu dan gula manis.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/100x100?text=ThaiTea" alt="Thai Tea" class="coffee-img">
+                    <h3>Thai Tea</h3>
+                    <p>Teh Thailand klasik, harum dan creamy.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+    
+
+        <footer>
+        <p>&copy; 2025 Rumah Kopi Si Bungsu. Semua hak cipta dilindungi.</p>
+        <div style="margin-top:10px;">
+            <!-- WhatsApp -->
+            <a href="https://wa.me/6285691976684" target="_blank" style="margin-right:15px; text-decoration:none; color:white; font-weight:bold;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" style="width:24px; vertical-align:middle; margin-right:5px;">
+                085691976684
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/rumah.kopi.sibungsu/" target="_blank" style="text-decoration:none; color:white; font-weight:bold;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" style="width:24px; vertical-align:middle; margin-right:5px;">
+                rumah.kopi.sibungsu
+            </a>
+        </div>
+    </footer>
+
+
+
+    <script>
+        // Animasi scroll
+        const sections = document.querySelectorAll('.section, .menu-item');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting){
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
